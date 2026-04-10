@@ -1,0 +1,6 @@
+.env
+.claude/
+.skills/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
